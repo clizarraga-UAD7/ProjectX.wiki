@@ -1,0 +1,3 @@
+
+## Similar to other pages
+
